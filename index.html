@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="assets/images/HoneyLogo.svg" type="image/svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Honey-Shop</title>
+  </head>
+  <body>
+    <header>
+      <section class="nav">
+        <img src="assets/images/HoneyLogo.svg" alt="shop-logo" class="logo" height="100px" />
+      </section>
+    </header>
+    <main>
+      <section class="hero">
+        <section class="left-img">
+          <img src="assets/images/honeystick.svg" alt="Honey stick" class="stick-img" height="150px" />
+          <img src="assets/images/honeyJar.svg" alt="Honey jar" class="jar-img" height="167px" />
+        </section>
+        <section class="hero-content">
+          <div class="hero-title-container">
+            <h1 id="title">Raw, pur <span>and healthy</span></h1>
+          </div>
+          <div class="cta-btn-conatiner">
+            <button class="cta-add btn-principal">
+              <span class="btn-text">Add</span>
+              <span class="plus-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <button class="cta-search btn-principal">
+              <span class="btn-text">Search</span>
+              <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            </button>
+          </div>
+        </section>
+        <section class="right-img">
+          <img src="assets/images/cute-cartoon-bee-illustration.svg" alt="Cartoon bee" class="bee-img" height="250px" />
+          <!-- Honey comb -->
+          <div class="honeycomb">
+            <ul class="row">
+              <li>
+                <div class="cell"></div>
+              </li>
+              <li>
+                <div class="cell"></div>
+              </li>
+            </ul>
+            <ul class="row">
+              <li>
+                <div class="cell"></div>
+              </li>
+              <li>
+                <div class="cell"></div>
+              </li>
+              <li>
+                <div class="cell"></div>
+              </li>
+            </ul>
+            <ul class="row">
+              <li>
+                <div class="cell"></div>
+              </li>
+              <li>
+                <div class="cell"></div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </section>
+       
+      <section class="feature-container add-container">
+        <!-- Admin Form (Add Mode) -->
+        <section class="form-container">
+          <div class="title-container">
+              <h2 class="form-title">Item details</h2>
+          </div>
+          <div class="form-section">
+              <div class="sub-form">
+                <label for="item-name">Name</label>
+                <input type="text" id="item-name" placeholder="Enter item name"/>
+              </div>
+              <div class="sub-form">
+                <label for="admin-item-category">Category</label>
+                <select name="product" id="admin-item-category">
+                <option value="Forest Honeys">Forest Honeys</option>
+                <option value="Blossom Honeys">Blossom Honeys</option>
+                <option value="Herb Honeys">Herb Honeys</option>
+                </select>
+              </div>
+              <div class="sub-form">
+                <label for="item-price">Price</label>
+                <input type="number" id="item-price" placeholder="0.00"/>
+              </div>
+              <div class="sub-form">
+                <label for="input-img" id="drop-area">Photo
+                  <input type="file" id="input-img" name="input-img" accept="image/*" hidden/>
+                  <div id="img-view">
+                    <i id="upload-icon" class="fa-solid fa-cloud-arrow-down"></i>
+                    <p>Choose an image file <br>or drag it here</p>
+                  </div>
+                </label>
+              </div>
+              <div class="sub-form">
+                <label for="item-description">Description</label>
+                <textarea name="item-description" id="item-description" rows="5" cols="10" placeholder="Enter item description..."></textarea>
+              </div>
+              <div class="btn-form">
+                <button id="btn-add">ADD</button>
+                <button id="btn-init">Init</button>
+              </div>
+            </div> 
+        </section>
+        <section class="item-container">
+          <div class="subtitle-container">
+              <h2 class="form-title">Available Items</h2>
+          </div>
+          <div class="checkout-summary">
+            <p id="checkout-info">Total items: <span id="item-result-count"></span></p>
+            <p id="checkout-info">Total price: <span id="total-price"></span></p>
+            <p id="checkout-info"><span id="no-items-message"></span></p>
+
+            <div class="dropdown-container">
+              <div class="dropdown-selected">
+                <span id="selectedText">Choose a category...</span>
+                <div class="dropdown-arrow">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </div>
+              <div class="dropdown-options">
+                <div class="dropdown-option">
+                    <span class="option-category">Forest Honeys</span>
+                </div>
+                <div class="dropdown-option">
+                    <span class="option-category">Blossom Honeys</span>
+                </div>
+                <div class="dropdown-option">
+                    <span class="option-category">Herb Honeys</span>
+                </div>
+              </div> 
+            </div>
+          </div>
+          <div class="card-container">
+            <div class="card-grid">
+            </div>
+          </div>
+        </section>
+      </section>
+      <section class="feature-container search-container">
+        <!-- User Form (Search Mode) -->
+        <section class="form-container">
+            <div class="title-container">
+                <h2 class="form-title">Filters</h2>
+            </div>
+            <div class="form-section">
+                <div class="sub-form">
+                  <label for="item-keyword">Keyword</label>
+                  <input type="text" id="item-keyword"/>
+                </div>
+                <div class="sub-form">
+                  <label for="user-item-category">Category</label>
+                  <select name="product" id="user-item-category">
+                  <option value="Forest Honeys">Forest Honeys</option>
+                  <option value="Blossom Honeys">Blossom Honeys</option>
+                  <option value="Herb Honeys">Herb Honeys</option>
+                  </select>
+                </div>
+                <div class="sub-form">
+                  <label for="min-item-price">Min Price</label>
+                  <input type="number" id="min-item-price"/>
+                </div>
+                <div class="sub-form">
+                  <label for="max-item-price">Max price</label>
+                  <input type="number" id="max-item-price"/>
+                </div>
+                <div class="btn-form">
+                  <button id="btn-search">Search</button>
+                  <button id="btn-init-search">Init</button>
+                </div>
+            </div>
+        </section>
+        <section class="item-container">
+          <div class="subtitle-container">
+              <h2 class="form-title">Available Items</h2>
+          </div>
+          <div class="result-search-cart">
+            <div class="checkout-summary-cart">
+              <p id="checkout-info-cart">Result: <span id="result-count-search">0 product(s)</span></p>
+            </div>
+            <div id="cart-icon">
+              <i class="fa-solid fa-basket-shopping"></i>
+              <span class="cart-item-count">0</span>
+            </div>
+          </div>
+
+          <div class="cart">
+            <h2 class="cart-title">Your cart</h2>
+            <div class="cart-content">
+              <!-- <div class="cart-box">
+                <img src="assets\images\blossom1.webp" alt="image" class="cart-img">
+                <div class="cart-detail">
+                  <h2 class="cart-product-title">honey</h2>
+                  <span class="cart-price">1200 DA</span>
+                  <div class="cart-quantity">
+                    <button id="decrement">-</button>
+                    <span class="number">1</span>
+                    <button id="increment">+</button>
+                  </div>
+                </div>
+                <i class="fa-solid fa-trash"></i>
+              </div> -->
+            </div> 
+            <div class="total">
+              <div class="total-title">Total</div>
+              <div class="total-price">0 DA</div>
+            </div>
+            <button class="btn-buy">Buy Now</button>
+            <i class="fa-solid fa-xmark" id="cart-close"></i>
+          </div>
+
+          <div class="card-container">
+            <div class="search-result">
+              <div class="card-grid">
+              </div>
+            </div>
+          </div> 
+        </section>
+      </section>
+    </main>
+    <!-- <footer>
+      <section class="footer-log">
+        <img src="assets/images/HoneyLogo.svg" alt="shop-logo" class="logo" height="150px"/>
+      </section>
+    </footer> -->
+    <script src="script.js"></script>
+  </body>
+</html>
