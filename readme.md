@@ -1,6 +1,6 @@
 # 🍯 Honey Shop — Mini Web App
 
-A simple and clean front-end web application for browsing and managing honey products. Built as a sprint project using vanilla HTML, CSS, and JavaScript.
+A simple and clean front-end web application for browsing and managing honey products. Built as a sprint project using  HTML, CSS, and vanilla JavaScript.
 
 ---
 
